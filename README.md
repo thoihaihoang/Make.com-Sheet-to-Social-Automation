@@ -1,5 +1,3 @@
-# sheet-to-social-automation
-A fully automated social media posting system using Google Sheets, Perplexity AI, OpenAI, and MAKE.com
 # 🧠 Sheet-to-Social Automation with MAKE.com
 
 This project showcases a powerful AI-based social media automation built using [MAKE.com](https://www.make.com) (formerly Integromat). It automates social content generation and publishing from a simple Google Sheet using **Perplexity AI**, **OpenAI**, and major social platforms.
